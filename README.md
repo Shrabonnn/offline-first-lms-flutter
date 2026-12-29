@@ -88,5 +88,5 @@ API documentation: https://jobs-task-api.bornocode.com/docs
 
 ## Links
 
-- APK: <YOUR_APK_DRIVE_LINK>
-- Approach document: <YOUR_GOOGLE_DOC_LINK>
+- APK: https://drive.google.com/drive/folders/1LWXJuDElZI0UfzY_XvnX8Z1bN61YPno-
+- Approach document: https://drive.google.com/drive/folders/1Z7NqE5sfNWbnctgpBczTPafnDO4gaQSw
